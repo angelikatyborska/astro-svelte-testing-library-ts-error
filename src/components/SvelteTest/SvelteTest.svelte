@@ -7,7 +7,6 @@
     lightness: number;
   }
 
-  let { lightness }: Props = $props();
   const counter = createCounter();
 
   let hue = $derived.by<number>(() => {
@@ -16,7 +15,7 @@
   });
 </script>
 
-<div class={style.counter} style:background-color={`hsl(${hue} 80% ${lightness}%)`}>
+<div class={style.counter} style:background-color={`hsl(${hue} 80% 90%)`}>
   <p>Count: {counter.count}</p>
   <button onclick={counter.increment}>Increment</button>
   <button onclick={counter.decrement}>Decrement</button>
